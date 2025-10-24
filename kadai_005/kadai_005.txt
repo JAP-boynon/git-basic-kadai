@@ -1,0 +1,19 @@
+Last login: Fri Oct 24 18:45:56 on ttys000
+matsushitanozomi@Mac ~ % mkdir git_challenge
+matsushitanozomi@Mac ~ % cd git_challenge
+matsushitanozomi@Mac git_challenge % git init
+Initialized empty Git repository in /Users/matsushitanozomi/git_challenge/.git/
+matsushitanozomi@Mac git_challenge % vim hello_world.txt
+matsushitanozomi@Mac git_challenge % git add hello_world.txt
+matsushitanozomi@Mac git_challenge % git commit -m "hello_world.txtを作成してHello,woeld\!を追加"
+[main (root-commit) 1916a72] hello_world.txtを作成してHello,woeld!を追加
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+ create mode 100644 hello_world.txt
+matsushitanozomi@Mac git_challenge % echo "こんにちは、世界！" >> hello_world.txt
+matsushitanozomi@Mac git_challenge % git add hello_world.txt
+matsushitanozomi@Mac git_challenge % git commit  -m "こんにちは、世界！を追記"
+[main 47ba790] こんにちは、世界！を追記
+ 1 file changed, 1 insertion(+)
+matsushitanozomi@Mac git_challenge % git log --oneline
+47ba790 (HEAD -> main) こんにちは、世界！を追記
+1916a72 hello_world.txtを作成してHello,woeld!を追加
